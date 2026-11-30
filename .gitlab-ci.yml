@@ -1,5 +1,8 @@
 variables:
   TURBO_TELEMETRY_DISABLED: 1
+  DOCKER_HOST: "tcp://docker:2375"
+  DOCKER_TLS_CERTDIR: ""
+  DOCKER_DRIVER: overlay2
 
 workflow:
   rules:
@@ -94,6 +97,8 @@ docker-image:
   services:
     - name: ${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/docker:dind
       alias: docker
+      # explicitly disable tls to avoid docker startup interruption
+      command: [ "--tls=false" ]
   script:
     - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
     - docker build -t $CI_REGISTRY_IMAGE/bulletin-test-backend-elysia:latest .
