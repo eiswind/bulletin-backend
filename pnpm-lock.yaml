@@ -187,19 +187,19 @@ importers:
     dependencies:
       '@bogeychan/elysia-logger':
         specifier: ^0.1.10
-        version: 0.1.10(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(pino@10.3.1)
+        version: 0.1.10(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(pino@10.3.1)
       '@electric-sql/pglite':
         specifier: ^0.6.0
         version: 0.6.3
       '@elysiajs/bearer':
         specifier: ^1.4.4
-        version: 1.4.4(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))
+        version: 1.4.4(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))
       '@elysiajs/node':
         specifier: ^1.4.5
-        version: 1.4.5(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))
+        version: 1.4.5(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))
       '@elysiajs/openapi':
         specifier: ^1.4.15
-        version: 1.4.17(@sinclair/typebox@0.34.52)(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(typescript@6.0.3)
+        version: 1.4.17(@sinclair/typebox@0.34.52)(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(typescript@6.0.3)
       '@sinclair/typebox':
         specifier: 0.34.52
         version: 0.34.52
@@ -217,7 +217,7 @@ importers:
         version: 0.45.4(@electric-sql/pglite@0.6.3)
       elysia:
         specifier: ^1.4.28
-        version: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
+        version: 1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
       jsonwebtoken:
         specifier: ^9.0.3
         version: 9.0.3
@@ -1889,8 +1889,8 @@ packages:
   ecdsa-sig-formatter@1.0.11:
     resolution: {integrity: sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==}
 
-  elysia@1.4.33:
-    resolution: {integrity: sha512-JaUeXZCKDqO80pzkLAc8/78RpqoBFmFCwGcDjy8a0c0ODPc0H3ueKP58CVkMRp442bjGSLdNIM0Klq7abC0zSw==}
+  elysia@1.4.34:
+    resolution: {integrity: sha512-Gqh7P/ZN/0edQPAFJhfWfqZGo5Y2mHfTAozxtQMmLv/xHG+kHWxWqsZiN2JLA7DbdGR9f9jgZUL7MxtyBpvvZA==}
     peerDependencies:
       '@sinclair/typebox': '>= 0.34.0 < 1'
       '@types/bun': '>= 1.2.0'
@@ -2882,9 +2882,9 @@ packages:
 
 snapshots:
 
-  '@bogeychan/elysia-logger@0.1.10(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(pino@10.3.1)':
+  '@bogeychan/elysia-logger@0.1.10(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(pino@10.3.1)':
     dependencies:
-      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
+      elysia: 1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
       pino: 10.3.1
 
   '@borewit/text-codec@0.2.2': {}
@@ -2905,20 +2905,20 @@ snapshots:
 
   '@electric-sql/pglite@0.6.3': {}
 
-  '@elysiajs/bearer@1.4.4(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))':
+  '@elysiajs/bearer@1.4.4(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))':
     dependencies:
-      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
+      elysia: 1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
 
-  '@elysiajs/node@1.4.5(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))':
+  '@elysiajs/node@1.4.5(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))':
     dependencies:
       crossws: 0.4.5(srvx@0.11.15)
-      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
+      elysia: 1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
       srvx: 0.11.15
 
-  '@elysiajs/openapi@1.4.17(@sinclair/typebox@0.34.52)(elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(typescript@6.0.3)':
+  '@elysiajs/openapi@1.4.17(@sinclair/typebox@0.34.52)(elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
       '@sinclair/typebox': 0.34.52
-      elysia: 1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
+      elysia: 1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3)
       typescript: 6.0.3
 
   '@emnapi/core@2.0.0-beta.3':
@@ -3990,7 +3990,7 @@ snapshots:
     dependencies:
       safe-buffer: 5.2.1
 
-  elysia@1.4.33(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3):
+  elysia@1.4.34(@sinclair/typebox@0.34.52)(exact-mirror@0.2.9(@sinclair/typebox@0.34.52))(file-type@21.3.4(supports-color@10.2.2))(openapi-types@13.1.1)(typescript@6.0.3):
     dependencies:
       '@sinclair/typebox': 0.34.52
       cookie: 1.1.1
